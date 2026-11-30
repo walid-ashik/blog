@@ -5,7 +5,6 @@ date: 2026-06-01
 finished: 2026-06-30
 status: finished # reading | finished
 cover: cover.webp
-goodreads: "https://www.goodreads.com/book/show/29100930-the-productive-muslim"
 ---
 
 <!--
